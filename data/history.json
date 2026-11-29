@@ -386,6 +386,18 @@
       "finalCorners": 14,
       "status": "WIN",
       "publishedAtUtc": "2026-11-24T20:36:31Z"
+    },
+    {
+      "kickoffUtc": "2026-11-29T14:05:00Z",
+      "league": "Premier League",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Tottenham",
+      "line": "9+",
+      "probability": 55.29,
+      "odds": 2.0,
+      "finalCorners": 6,
+      "status": "LOST",
+      "publishedAtUtc": "2026-11-24T20:36:39Z"
     }
   ]
 }
