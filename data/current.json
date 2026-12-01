@@ -68,6 +68,17 @@
       "odds": 1.8,
       "signal": "SIGNAL",
       "publishedAtUtc": "2026-11-30T18:48:15Z"
+    },
+    {
+      "kickoffUtc": "2026-12-02T20:30:00Z",
+      "league": "La Liga",
+      "homeTeam": "Barcelona",
+      "awayTeam": "Atletico Madrid",
+      "line": "9+",
+      "probability": 59.86,
+      "odds": 1.72,
+      "signal": "SIGNAL",
+      "publishedAtUtc": "2026-12-01T14:27:35Z"
     }
   ]
 }
