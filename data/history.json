@@ -434,6 +434,18 @@
       "finalCorners": 8,
       "status": "LOST",
       "publishedAtUtc": "2026-11-30T18:42:20Z"
+    },
+    {
+      "kickoffUtc": "2026-12-02T20:15:00Z",
+      "league": "Premier League",
+      "homeTeam": "Brentford",
+      "awayTeam": "Arsenal",
+      "line": "9+",
+      "probability": 53.99,
+      "odds": 1.83,
+      "finalCorners": 6,
+      "status": "LOST",
+      "publishedAtUtc": "2026-11-30T18:44:18Z"
     }
   ]
 }
