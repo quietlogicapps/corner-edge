@@ -446,6 +446,18 @@
       "finalCorners": 6,
       "status": "LOST",
       "publishedAtUtc": "2026-11-30T18:44:18Z"
+    },
+    {
+      "kickoffUtc": "2026-12-02T20:30:00Z",
+      "league": "La Liga",
+      "homeTeam": "Barcelona",
+      "awayTeam": "Atletico Madrid",
+      "line": "9+",
+      "probability": 59.86,
+      "odds": 1.72,
+      "finalCorners": 12,
+      "status": "WIN",
+      "publishedAtUtc": "2026-12-01T14:27:35Z"
     }
   ]
 }
