@@ -79,6 +79,17 @@
       "odds": 1.72,
       "signal": "SIGNAL",
       "publishedAtUtc": "2026-12-02T22:30:23Z"
+    },
+    {
+      "kickoffUtc": "2026-12-05T20:00:00Z",
+      "league": "Premier League",
+      "homeTeam": "Brentford",
+      "awayTeam": "Manchester City",
+      "line": "9+",
+      "probability": 60.75,
+      "odds": 1.72,
+      "signal": "SIGNAL",
+      "publishedAtUtc": "2026-12-03T20:35:40Z"
     }
   ]
 }
