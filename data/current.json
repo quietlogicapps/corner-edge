@@ -26,17 +26,6 @@
   },
   "signals": [
     {
-      "kickoffUtc": "2026-12-05T17:30:00Z",
-      "league": "Bundesliga",
-      "homeTeam": "Eintracht",
-      "awayTeam": "Werder",
-      "line": "9+",
-      "probability": 57.61,
-      "odds": 1.72,
-      "signal": "SIGNAL",
-      "publishedAtUtc": "2026-12-01T14:40:25Z"
-    },
-    {
       "kickoffUtc": "2026-12-05T20:00:00Z",
       "league": "La Liga",
       "homeTeam": "Barcelona",
