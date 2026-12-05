@@ -482,6 +482,18 @@
       "finalCorners": 16,
       "status": "WIN",
       "publishedAtUtc": "2026-12-02T22:24:13Z"
+    },
+    {
+      "kickoffUtc": "2026-12-05T14:30:00Z",
+      "league": "Bundesliga",
+      "homeTeam": "Union Berlin",
+      "awayTeam": "Hamburger",
+      "line": "9+",
+      "probability": 53.09,
+      "odds": 1.83,
+      "finalCorners": 7,
+      "status": "LOST",
+      "publishedAtUtc": "2026-12-01T14:38:16Z"
     }
   ]
 }
