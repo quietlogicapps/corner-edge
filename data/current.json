@@ -24,17 +24,5 @@
       }
     ]
   },
-  "signals": [
-    {
-      "kickoffUtc": "2026-12-05T20:00:00Z",
-      "league": "La Liga",
-      "homeTeam": "Barcelona",
-      "awayTeam": "Celta Vigo",
-      "line": "9+",
-      "probability": 54.13,
-      "odds": 1.72,
-      "signal": "SIGNAL",
-      "publishedAtUtc": "2026-12-02T22:30:23Z"
-    }
-  ]
+  "signals": []
 }
