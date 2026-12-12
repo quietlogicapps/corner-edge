@@ -28,17 +28,6 @@
     {
       "kickoffUtc": "2026-12-12T15:00:00Z",
       "league": "Premier League",
-      "homeTeam": "Fulham",
-      "awayTeam": "Brentford",
-      "line": "9+",
-      "probability": 56.38,
-      "odds": 1.72,
-      "signal": "SIGNAL",
-      "publishedAtUtc": "2026-12-08T17:29:45Z"
-    },
-    {
-      "kickoffUtc": "2026-12-12T15:00:00Z",
-      "league": "Premier League",
       "homeTeam": "Liverpool",
       "awayTeam": "Leeds",
       "line": "9+",
