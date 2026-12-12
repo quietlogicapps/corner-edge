@@ -35,6 +35,17 @@
       "odds": 1.66,
       "signal": "SIGNAL",
       "publishedAtUtc": "2026-12-11T17:04:25Z"
+    },
+    {
+      "kickoffUtc": "2026-12-13T13:00:00Z",
+      "league": "La Liga",
+      "homeTeam": "Atletico Madrid",
+      "awayTeam": "Valencia",
+      "line": "3+",
+      "probability": 67.47,
+      "odds": 1.66,
+      "signal": "SIGNAL",
+      "publishedAtUtc": "2026-12-12T16:32:31Z"
     }
   ]
 }
