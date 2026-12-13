@@ -24,17 +24,5 @@
       }
     ]
   },
-  "signals": [
-    {
-      "kickoffUtc": "2026-12-13T20:00:00Z",
-      "league": "La Liga",
-      "homeTeam": "Real Madrid",
-      "awayTeam": "Osasuna",
-      "line": "3+",
-      "probability": 63.84,
-      "odds": 1.72,
-      "signal": "SIGNAL",
-      "publishedAtUtc": "2026-12-13T16:28:37Z"
-    }
-  ]
+  "signals": []
 }
