@@ -23,6 +23,18 @@
       "finalCards": 6,
       "status": "WIN",
       "publishedAtUtc": "2026-12-04T15:01:55Z"
+    },
+    {
+      "kickoffUtc": "2026-12-13T14:00:00Z",
+      "league": "Premier League",
+      "homeTeam": "Brighton",
+      "awayTeam": "Everton",
+      "line": "3+",
+      "probability": 61.58,
+      "odds": 1.66,
+      "finalCards": 4,
+      "status": "WIN",
+      "publishedAtUtc": "2026-12-11T17:04:25Z"
     }
   ]
 }
