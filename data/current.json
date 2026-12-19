@@ -26,17 +26,6 @@
   },
   "signals": [
     {
-      "kickoffUtc": "2026-12-19T12:30:00Z",
-      "league": "Premier League",
-      "homeTeam": "Brentford",
-      "awayTeam": "Newcastle",
-      "line": "9+",
-      "probability": 54.26,
-      "odds": 1.72,
-      "signal": "SIGNAL",
-      "publishedAtUtc": "2026-12-15T16:39:12Z"
-    },
-    {
       "kickoffUtc": "2026-12-20T14:00:00Z",
       "league": "Premier League",
       "homeTeam": "Nottingham Forest",
