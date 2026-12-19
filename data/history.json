@@ -554,6 +554,18 @@
       "finalCorners": 12,
       "status": "WIN",
       "publishedAtUtc": "2026-12-08T17:30:00Z"
+    },
+    {
+      "kickoffUtc": "2026-12-19T15:00:00Z",
+      "league": "Premier League",
+      "homeTeam": "Leeds",
+      "awayTeam": "Fulham",
+      "line": "9+",
+      "probability": 54.74,
+      "odds": 1.83,
+      "finalCorners": 6,
+      "status": "LOST",
+      "publishedAtUtc": "2026-12-15T16:43:42Z"
     }
   ]
 }
