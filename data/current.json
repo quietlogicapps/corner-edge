@@ -57,17 +57,6 @@
       "odds": 2.0,
       "signal": "SIGNAL",
       "publishedAtUtc": "2026-12-16T17:47:00Z"
-    },
-    {
-      "kickoffUtc": "2026-12-19T17:30:00Z",
-      "league": "La Liga",
-      "homeTeam": "Osasuna",
-      "awayTeam": "Villarreal",
-      "line": "9+",
-      "probability": 53.16,
-      "odds": 1.8,
-      "signal": "SIGNAL",
-      "publishedAtUtc": "2026-12-17T18:41:21Z"
     }
   ]
 }

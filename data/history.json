@@ -578,6 +578,18 @@
       "finalCorners": 11,
       "status": "WIN",
       "publishedAtUtc": "2026-12-15T16:39:12Z"
+    },
+    {
+      "kickoffUtc": "2026-12-19T17:30:00Z",
+      "league": "La Liga",
+      "homeTeam": "Osasuna",
+      "awayTeam": "Villarreal",
+      "line": "9+",
+      "probability": 53.16,
+      "odds": 1.8,
+      "finalCorners": 8,
+      "status": "LOST",
+      "publishedAtUtc": "2026-12-17T18:41:21Z"
     }
   ]
 }
