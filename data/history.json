@@ -590,6 +590,18 @@
       "finalCorners": 8,
       "status": "LOST",
       "publishedAtUtc": "2026-12-17T18:41:21Z"
+    },
+    {
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "league": "Premier League",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Crystal Palace",
+      "line": "9+",
+      "probability": 55.7,
+      "odds": 2.0,
+      "finalCorners": 9,
+      "status": "LOST",
+      "publishedAtUtc": "2026-12-15T17:00:59Z"
     }
   ]
 }
