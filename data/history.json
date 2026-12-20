@@ -614,6 +614,18 @@
       "finalCorners": 7,
       "status": "LOST",
       "publishedAtUtc": "2026-12-15T16:56:21Z"
+    },
+    {
+      "kickoffUtc": "2026-12-20T14:30:00Z",
+      "league": "Bundesliga",
+      "homeTeam": "Freiburg",
+      "awayTeam": "Stuttgart",
+      "line": "9+",
+      "probability": 53.47,
+      "odds": 2.0,
+      "finalCorners": 14,
+      "status": "WIN",
+      "publishedAtUtc": "2026-12-16T17:47:00Z"
     }
   ]
 }
