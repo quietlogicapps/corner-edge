@@ -51,7 +51,7 @@
       noSignals: "There are no upcoming signals published at the moment.",
       noSignalsInfoTitle: "No qualifying selections right now",
       noSignalsInfoText:
-        "Corner Edge analyses fixtures from Premier League, La Liga, Serie A and Bundesliga only. Selections are published 24–48 hours before kick-off. The model evaluates statistical probability independently of the market and generates a signal only when it exceeds a historically validated threshold. Market-based EV calculations are not used to select or rank signals. Domestic cups, European club competitions and international matches are not analysed, as squad rotation and line-up uncertainty can distort the data.",
+        "Corner Edge analyses fixtures from Premier League, EFL Championship, La Liga, Serie A and Bundesliga only. Selections are published 24–48 hours before kick-off. The model evaluates statistical probability independently of the market and generates a signal only when it exceeds a historically validated threshold. Market-based EV calculations are not used to select or rank signals. Domestic cups, European club competitions and international matches are not analysed, as squad rotation and line-up uncertainty can distort the data.",
       hitRate: "Hit rate",
       roi: "ROI",
       profit: "Profit",
@@ -107,7 +107,7 @@
       infoP3:
         "Odds are added only after the relevant market becomes available. They are shown so visitors can compare the market price with the model’s independent estimate. Only predictions with available odds are published as signals.",
       infoP4:
-        "The model covers Premier League, La Liga, Serie A and Bundesliga only. It does not analyse domestic cups, club competitions or international matches.",
+        "The model covers Premier League, EFL Championship, La Liga, Serie A and Bundesliga only. It does not analyse domestic cups, club competitions or international matches.",
       infoP5: "Published completed predictions and their actual results can be checked in the History section.",
       infoP6: "Statistical analysis only — probabilities are estimates, not guarantees.",
       infoClose: "Close",
@@ -126,9 +126,9 @@
       colFinalCards: "Final cards",
       colFinalUo: "Final total",
       noSignalsInfoTextCards:
-        "Corner Edge analyses fixtures from Premier League, La Liga, Serie A and Bundesliga only. Selections are published 24–48 hours before kick-off. The cards model evaluates statistical probability independently of the market and generates a signal only when it exceeds a historically validated threshold. Market-based EV calculations are not used to select or rank signals. Domestic cups, European club competitions and international matches are not analysed, as squad rotation and line-up uncertainty can distort the data.",
+        "Corner Edge analyses fixtures from Premier League, EFL Championship, La Liga, Serie A and Bundesliga only. Selections are published 24–48 hours before kick-off. The cards model evaluates statistical probability independently of the market and generates a signal only when it exceeds a historically validated threshold. Market-based EV calculations are not used to select or rank signals. Domestic cups, European club competitions and international matches are not analysed, as squad rotation and line-up uncertainty can distort the data.",
       noSignalsInfoTextUo:
-        "Corner Edge analyses fixtures from Premier League, La Liga, Serie A and Bundesliga only. Selections are published 24–48 hours before kick-off. The over/under model evaluates statistical probability independently of the market and generates a signal only when it exceeds a historically validated threshold. Market-based EV calculations are not used to select or rank signals. Domestic cups, European club competitions and international matches are not analysed, as squad rotation and line-up uncertainty can distort the data.",
+        "Corner Edge analyses fixtures from Premier League, EFL Championship, La Liga, Serie A and Bundesliga only. Selections are published 24–48 hours before kick-off. The over/under model evaluates statistical probability independently of the market and generates a signal only when it exceeds a historically validated threshold. Market-based EV calculations are not used to select or rank signals. Domestic cups, European club competitions and international matches are not analysed, as squad rotation and line-up uncertainty can distort the data.",
     },
     bg: {
       matchAnalysis: "АНАЛИЗ НА МАЧОВЕ",
@@ -138,7 +138,7 @@
       noSignals: "В момента няма публикувани предстоящи сигнали.",
       noSignalsInfoTitle: "В момента няма селекции, покриващи критериите",
       noSignalsInfoText:
-        "Corner Edge анализира само мачове от Premier League, La Liga, Serie A и Bundesliga. Селекциите се публикуват 24–48 часа преди началото. Моделът оценява статистическата вероятност независимо от пазара и генерира сигнал само когато тя премине исторически валидирания праг. Пазарни EV изчисления не се използват за подбор или подреждане на сигналите. Мачове за национални купи, европейски клубни турнири и международни срещи не се анализират, защото ротациите в съставите и несигурността около титулярите могат да изкривят данните.",
+        "Corner Edge анализира само мачове от Premier League, Чемпиъншип, La Liga, Serie A и Bundesliga. Селекциите се публикуват 24–48 часа преди началото. Моделът оценява статистическата вероятност независимо от пазара и генерира сигнал само когато тя премине исторически валидирания праг. Пазарни EV изчисления не се използват за подбор или подреждане на сигналите. Мачове за национални купи, европейски клубни турнири и международни срещи не се анализират, защото ротациите в съставите и несигурността около титулярите могат да изкривят данните.",
       hitRate: "Успеваемост",
       roi: "ROI",
       profit: "Печалба",
@@ -195,7 +195,7 @@
       infoP3:
         "Коефициентът се добавя едва след като съответният пазар стане наличен. Той е показан, за да се сравни пазарната цена с независимата оценка на модела. Само прогнози с наличен коефициент се публикуват като сигнали.",
       infoP4:
-        "Моделът работи само за Premier League, La Liga, Serie A и Bundesliga. Не анализира купи, клубни турнири или международни мачове.",
+        "Моделът работи само за Premier League, Чемпиъншип, La Liga, Serie A и Bundesliga. Не анализира купи, клубни турнири или международни мачове.",
       infoP5: "Публикуваните завършени прогнози и реалните им резултати могат да бъдат проверени в секция „История“.",
       infoP6: "Само статистически анализ — вероятностите са оценки, не гаранции.",
       infoClose: "Затвори",
@@ -214,9 +214,9 @@
       colFinalCards: "Крайни картони",
       colFinalUo: "Краен тотал",
       noSignalsInfoTextCards:
-        "Corner Edge анализира мачове само от Premier League, La Liga, Serie A и Bundesliga. Селекциите се публикуват 24–48 часа преди началото. Моделът за картони оценява статистическата вероятност независимо от пазара и генерира сигнал само когато тя надхвърли исторически валидиран праг. Пазарни EV изчисления не се използват за избор или подреждане на сигнали. Национални купи, европейски клубни турнири и международни мачове не се анализират, тъй като ротациите и несигурността в съставите могат да изкривят данните.",
+        "Corner Edge анализира мачове само от Premier League, Чемпиъншип, La Liga, Serie A и Bundesliga. Селекциите се публикуват 24–48 часа преди началото. Моделът за картони оценява статистическата вероятност независимо от пазара и генерира сигнал само когато тя надхвърли исторически валидиран праг. Пазарни EV изчисления не се използват за избор или подреждане на сигнали. Национални купи, европейски клубни турнири и международни мачове не се анализират, тъй като ротациите и несигурността в съставите могат да изкривят данните.",
       noSignalsInfoTextUo:
-        "Corner Edge анализира мачове само от Premier League, La Liga, Serie A и Bundesliga. Селекциите се публикуват 24–48 часа преди началото. Моделът Над/Под оценява статистическата вероятност независимо от пазара и генерира сигнал само когато тя надхвърли исторически валидиран праг. Пазарни EV изчисления не се използват за избор или подреждане на сигнали. Национални купи, европейски клубни турнири и международни мачове не се анализират, тъй като ротациите и несигурността в съставите могат да изкривят данните.",
+        "Corner Edge анализира мачове само от Premier League, Чемпиъншип, La Liga, Serie A и Bundesliga. Селекциите се публикуват 24–48 часа преди началото. Моделът Над/Под оценява статистическата вероятност независимо от пазара и генерира сигнал само когато тя надхвърли исторически валидиран праг. Пазарни EV изчисления не се използват за избор или подреждане на сигнали. Национални купи, европейски клубни турнири и международни мачове не се анализират, тъй като ротациите и несигурността в съставите могат да изкривят данните.",
     },
     es: {
       matchAnalysis: "ANÁLISIS DEL PARTIDO",
@@ -226,7 +226,7 @@
       noSignals: "En este momento no hay señales próximas publicadas.",
       noSignalsInfoTitle: "No hay selecciones que cumplan los criterios en este momento",
       noSignalsInfoText:
-        "Corner Edge analiza únicamente partidos de Premier League, La Liga, Serie A y Bundesliga. Las selecciones se publican entre 24 y 48 horas antes del inicio. El modelo evalúa la probabilidad estadística de forma independiente del mercado y genera una señal solo cuando supera un umbral validado históricamente. Los cálculos de EV basados en el mercado no se utilizan para seleccionar ni clasificar las señales. Las copas nacionales, las competiciones europeas de clubes y los partidos internacionales no se analizan, ya que las rotaciones de plantilla y la incertidumbre sobre las alineaciones pueden distorsionar los datos.",
+        "Corner Edge analiza únicamente partidos de Premier League, EFL Championship, La Liga, Serie A y Bundesliga. Las selecciones se publican entre 24 y 48 horas antes del inicio. El modelo evalúa la probabilidad estadística de forma independiente del mercado y genera una señal solo cuando supera un umbral validado históricamente. Los cálculos de EV basados en el mercado no se utilizan para seleccionar ni clasificar las señales. Las copas nacionales, las competiciones europeas de clubes y los partidos internacionales no se analizan, ya que las rotaciones de plantilla y la incertidumbre sobre las alineaciones pueden distorsionar los datos.",
       hitRate: "Tasa de acierto",
       roi: "ROI",
       profit: "Beneficio",
@@ -283,7 +283,7 @@
       infoP3:
         "Las cuotas se añaden solo cuando el mercado correspondiente está disponible. Se muestran para comparar el precio del mercado con la estimación independiente del modelo. Solo se publican como señales las predicciones con cuotas disponibles.",
       infoP4:
-        "El modelo cubre únicamente la Premier League, La Liga, la Serie A y la Bundesliga. No analiza copas nacionales, competiciones de clubes ni partidos internacionales.",
+        "El modelo cubre únicamente la Premier League, la EFL Championship, La Liga, la Serie A y la Bundesliga. No analiza copas nacionales, competiciones de clubes ni partidos internacionales.",
       infoP5: "Las predicciones completadas publicadas y sus resultados reales pueden consultarse en la sección Historial.",
       infoP6: "Solo análisis estadístico: las probabilidades son estimaciones, no garantías.",
       infoClose: "Cerrar",
@@ -302,9 +302,9 @@
       colFinalCards: "Tarjetas finales",
       colFinalUo: "Total final",
       noSignalsInfoTextCards:
-        "Corner Edge analiza partidos solo de Premier League, La Liga, Serie A y Bundesliga. Las selecciones se publican 24–48 horas antes del inicio. El modelo de tarjetas evalúa la probabilidad estadística de forma independiente del mercado y genera una señal solo cuando supera un umbral validado históricamente. No se usan cálculos de EV basados en el mercado para seleccionar o ordenar señales. No se analizan copas nacionales, competiciones europeas de clubes ni partidos internacionales, ya que las rotaciones y la incertidumbre en las alineaciones pueden distorsionar los datos.",
+        "Corner Edge analiza partidos solo de Premier League, EFL Championship, La Liga, Serie A y Bundesliga. Las selecciones se publican 24–48 horas antes del inicio. El modelo de tarjetas evalúa la probabilidad estadística de forma independiente del mercado y genera una señal solo cuando supera un umbral validado históricamente. No se usan cálculos de EV basados en el mercado para seleccionar o ordenar señales. No se analizan copas nacionales, competiciones europeas de clubes ni partidos internacionales, ya que las rotaciones y la incertidumbre en las alineaciones pueden distorsionar los datos.",
       noSignalsInfoTextUo:
-        "Corner Edge analiza partidos solo de Premier League, La Liga, Serie A y Bundesliga. Las selecciones se publican 24–48 horas antes del inicio. El modelo Más/Menos evalúa la probabilidad estadística de forma independiente del mercado y genera una señal solo cuando supera un umbral validado históricamente. No se usan cálculos de EV basados en el mercado para seleccionar o ordenar señales. No se analizan copas nacionales, competiciones europeas de clubes ni partidos internacionales, ya que las rotaciones y la incertidumbre en las alineaciones pueden distorsionar los datos.",
+        "Corner Edge analiza partidos solo de Premier League, EFL Championship, La Liga, Serie A y Bundesliga. Las selecciones se publican 24–48 horas antes del inicio. El modelo Más/Menos evalúa la probabilidad estadística de forma independiente del mercado y genera una señal solo cuando supera un umbral validado históricamente. No se usan cálculos de EV basados en el mercado para seleccionar o ordenar señales. No se analizan copas nacionales, competiciones europeas de clubes ni partidos internacionales, ya que las rotaciones y la incertidumbre en las alineaciones pueden distorsionar los datos.",
     },
     "pt-BR": {
       matchAnalysis: "ANÁLISE DA PARTIDA",
@@ -314,7 +314,7 @@
       noSignals: "No momento não há sinais próximos publicados.",
       noSignalsInfoTitle: "No momento, não há seleções que atendam aos critérios",
       noSignalsInfoText:
-        "O Corner Edge analisa apenas partidas da Premier League, La Liga, Serie A e Bundesliga. As seleções são publicadas de 24 a 48 horas antes do início. O modelo avalia a probabilidade estatística independentemente do mercado e gera um sinal apenas quando ela supera um limite validado historicamente. Cálculos de EV baseados no mercado não são usados para selecionar ou classificar os sinais. Copas nacionais, competições europeias de clubes e partidas internacionais não são analisadas, pois rotações no elenco e a incerteza sobre as escalações podem distorcer os dados.",
+        "O Corner Edge analisa apenas partidas da Premier League, EFL Championship, La Liga, Serie A e Bundesliga. As seleções são publicadas de 24 a 48 horas antes do início. O modelo avalia a probabilidade estatística independentemente do mercado e gera um sinal apenas quando ela supera um limite validado historicamente. Cálculos de EV baseados no mercado não são usados para selecionar ou classificar os sinais. Copas nacionais, competições europeias de clubes e partidas internacionais não são analisadas, pois rotações no elenco e a incerteza sobre as escalações podem distorcer os dados.",
       hitRate: "Taxa de acerto",
       roi: "ROI",
       profit: "Lucro",
@@ -371,7 +371,7 @@
       infoP3:
         "As odds são adicionadas somente quando o mercado correspondente fica disponível. Elas são exibidas para comparar o preço de mercado com a estimativa independente do modelo. Apenas previsões com odds disponíveis são publicadas como sinais.",
       infoP4:
-        "O modelo cobre apenas Premier League, La Liga, Serie A e Bundesliga. Não analisa copas nacionais, competições de clubes ou jogos internacionais.",
+        "O modelo cobre apenas Premier League, EFL Championship, La Liga, Serie A e Bundesliga. Não analisa copas nacionais, competições de clubes ou jogos internacionais.",
       infoP5: "As previsões concluídas publicadas e seus resultados reais podem ser consultados na seção Histórico.",
       infoP6: "Apenas análise estatística — as probabilidades são estimativas, não garantias.",
       infoClose: "Fechar",
@@ -390,9 +390,9 @@
       colFinalCards: "Cartões finais",
       colFinalUo: "Total final",
       noSignalsInfoTextCards:
-        "Corner Edge analisa partidas apenas da Premier League, La Liga, Serie A e Bundesliga. As seleções são publicadas 24–48 horas antes do início. O modelo de cartões avalia a probabilidade estatística independentemente do mercado e gera um sinal somente quando ela ultrapassa um limiar historicamente validado. Cálculos de EV baseados no mercado não são usados para selecionar ou ranquear sinais. Copas domésticas, competições europeias de clubes e jogos internacionais não são analisados, pois rodízios e incerteza nas escalações podem distorcer os dados.",
+        "Corner Edge analisa partidas apenas da Premier League, EFL Championship, La Liga, Serie A e Bundesliga. As seleções são publicadas 24–48 horas antes do início. O modelo de cartões avalia a probabilidade estatística independentemente do mercado e gera um sinal somente quando ela ultrapassa um limiar historicamente validado. Cálculos de EV baseados no mercado não são usados para selecionar ou ranquear sinais. Copas domésticas, competições europeias de clubes e jogos internacionais não são analisados, pois rodízios e incerteza nas escalações podem distorcer os dados.",
       noSignalsInfoTextUo:
-        "Corner Edge analisa partidas apenas da Premier League, La Liga, Serie A e Bundesliga. As seleções são publicadas 24–48 horas antes do início. O modelo Mais/Menos avalia a probabilidade estatística independentemente do mercado e gera um sinal somente quando ela ultrapassa um limiar historicamente validado. Cálculos de EV baseados no mercado não são usados para selecionar ou ranquear sinais. Copas domésticas, competições europeias de clubes e jogos internacionais não são analisados, pois rodízios e incerteza nas escalações podem distorcer os dados.",
+        "Corner Edge analisa partidas apenas da Premier League, EFL Championship, La Liga, Serie A e Bundesliga. As seleções são publicadas 24–48 horas antes do início. O modelo Mais/Menos avalia a probabilidade estatística independentemente do mercado e gera um sinal somente quando ela ultrapassa um limiar historicamente validado. Cálculos de EV baseados no mercado não são usados para selecionar ou ranquear sinais. Copas domésticas, competições europeias de clubes e jogos internacionais não são analisados, pois rodízios e incerteza nas escalações podem distorcer os dados.",
     },
     de: {
       matchAnalysis: "SPIELANALYSE",
@@ -402,7 +402,7 @@
       noSignals: "Derzeit sind keine bevorstehenden Signale veröffentlicht.",
       noSignalsInfoTitle: "Derzeit gibt es keine Auswahl, die die Kriterien erfüllt",
       noSignalsInfoText:
-        "Corner Edge analysiert nur Spiele aus der Premier League, La Liga, Serie A und Bundesliga. Die Auswahlen werden 24–48 Stunden vor Anpfiff veröffentlicht. Das Modell bewertet die statistische Wahrscheinlichkeit unabhängig vom Markt und erzeugt nur dann ein Signal, wenn sie einen historisch validierten Schwellenwert überschreitet. Marktbasierte EV-Berechnungen werden weder zur Auswahl noch zur Einordnung der Signale verwendet. Nationale Pokalwettbewerbe, europäische Klubwettbewerbe und Länderspiele werden nicht analysiert, da Kaderrotationen und Unsicherheit bei den Aufstellungen die Daten verzerren können.",
+        "Corner Edge analysiert nur Spiele aus der Premier League, der EFL Championship, La Liga, Serie A und Bundesliga. Die Auswahlen werden 24–48 Stunden vor Anpfiff veröffentlicht. Das Modell bewertet die statistische Wahrscheinlichkeit unabhängig vom Markt und erzeugt nur dann ein Signal, wenn sie einen historisch validierten Schwellenwert überschreitet. Marktbasierte EV-Berechnungen werden weder zur Auswahl noch zur Einordnung der Signale verwendet. Nationale Pokalwettbewerbe, europäische Klubwettbewerbe und Länderspiele werden nicht analysiert, da Kaderrotationen und Unsicherheit bei den Aufstellungen die Daten verzerren können.",
       hitRate: "Trefferquote",
       roi: "ROI",
       profit: "Gewinn",
@@ -459,7 +459,7 @@
       infoP3:
         "Quoten werden erst hinzugefügt, wenn der betreffende Markt verfügbar ist. Sie dienen dem Vergleich des Marktpreises mit der unabhängigen Einschätzung des Modells. Nur Prognosen mit verfügbaren Quoten werden als Signale veröffentlicht.",
       infoP4:
-        "Das Modell deckt nur Premier League, La Liga, Serie A und Bundesliga ab. Nationale Pokale, Klubwettbewerbe und internationale Spiele werden nicht analysiert.",
+        "Das Modell deckt nur Premier League, EFL Championship, La Liga, Serie A und Bundesliga ab. Nationale Pokale, Klubwettbewerbe und internationale Spiele werden nicht analysiert.",
       infoP5:
         "Veröffentlichte abgeschlossene Prognosen und ihre tatsächlichen Ergebnisse können im Bereich Historie geprüft werden.",
       infoP6: "Nur statistische Analyse — Wahrscheinlichkeiten sind Schätzungen, keine Garantien.",
@@ -479,9 +479,9 @@
       colFinalCards: "Endgültige Karten",
       colFinalUo: "Endgültiger Total",
       noSignalsInfoTextCards:
-        "Corner Edge analysiert nur Spiele aus Premier League, La Liga, Serie A und Bundesliga. Auswahlen werden 24–48 Stunden vor Anpfiff veröffentlicht. Das Kartenmodell bewertet die statistische Wahrscheinlichkeit unabhängig vom Markt und erzeugt ein Signal nur, wenn sie eine historisch validierte Schwelle überschreitet. Marktbasierte EV-Berechnungen werden nicht zur Auswahl oder Rangfolge von Signalen verwendet. Nationale Pokale, europäische Klubwettbewerbe und Länderspiele werden nicht analysiert, da Rotation und Aufstellungsunsicherheit die Daten verzerren können.",
+        "Corner Edge analysiert nur Spiele aus Premier League, EFL Championship, La Liga, Serie A und Bundesliga. Auswahlen werden 24–48 Stunden vor Anpfiff veröffentlicht. Das Kartenmodell bewertet die statistische Wahrscheinlichkeit unabhängig vom Markt und erzeugt ein Signal nur, wenn sie eine historisch validierte Schwelle überschreitet. Marktbasierte EV-Berechnungen werden nicht zur Auswahl oder Rangfolge von Signalen verwendet. Nationale Pokale, europäische Klubwettbewerbe und Länderspiele werden nicht analysiert, da Rotation und Aufstellungsunsicherheit die Daten verzerren können.",
       noSignalsInfoTextUo:
-        "Corner Edge analysiert nur Spiele aus Premier League, La Liga, Serie A und Bundesliga. Auswahlen werden 24–48 Stunden vor Anpfiff veröffentlicht. Das Über/Unter-Modell bewertet die statistische Wahrscheinlichkeit unabhängig vom Markt und erzeugt ein Signal nur, wenn sie eine historisch validierte Schwelle überschreitet. Marktbasierte EV-Berechnungen werden nicht zur Auswahl oder Rangfolge von Signalen verwendet. Nationale Pokale, europäische Klubwettbewerbe und Länderspiele werden nicht analysiert, da Rotation und Aufstellungsunsicherheit die Daten verzerren können.",
+        "Corner Edge analysiert nur Spiele aus Premier League, EFL Championship, La Liga, Serie A und Bundesliga. Auswahlen werden 24–48 Stunden vor Anpfiff veröffentlicht. Das Über/Unter-Modell bewertet die statistische Wahrscheinlichkeit unabhängig vom Markt und erzeugt ein Signal nur, wenn sie eine historisch validierte Schwelle überschreitet. Marktbasierte EV-Berechnungen werden nicht zur Auswahl oder Rangfolge von Signalen verwendet. Nationale Pokale, europäische Klubwettbewerbe und Länderspiele werden nicht analysiert, da Rotation und Aufstellungsunsicherheit die Daten verzerren können.",
     },
     fr: {
       matchAnalysis: "ANALYSE DU MATCH",
@@ -491,7 +491,7 @@
       noSignals: "Aucun signal à venir n'est publié pour le moment.",
       noSignalsInfoTitle: "Aucune sélection ne répond actuellement aux critères",
       noSignalsInfoText:
-        "Corner Edge analyse uniquement des matchs de Premier League, de La Liga, de Serie A et de Bundesliga. Les sélections sont publiées 24 à 48 heures avant le coup d’envoi. Le modèle évalue la probabilité statistique indépendamment du marché et ne génère un signal que lorsqu’elle dépasse un seuil historiquement validé. Les calculs d’EV fondés sur le marché ne servent ni à sélectionner ni à classer les signaux. Les coupes nationales, les compétitions européennes de clubs et les matchs internationaux ne sont pas analysés, car les rotations d’effectif et l’incertitude concernant les compositions peuvent fausser les données.",
+        "Corner Edge analyse uniquement des matchs de Premier League, de l’EFL Championship, de La Liga, de Serie A et de Bundesliga. Les sélections sont publiées 24 à 48 heures avant le coup d’envoi. Le modèle évalue la probabilité statistique indépendamment du marché et ne génère un signal que lorsqu’elle dépasse un seuil historiquement validé. Les calculs d’EV fondés sur le marché ne servent ni à sélectionner ni à classer les signaux. Les coupes nationales, les compétitions européennes de clubs et les matchs internationaux ne sont pas analysés, car les rotations d’effectif et l’incertitude concernant les compositions peuvent fausser les données.",
       hitRate: "Taux de réussite",
       roi: "ROI",
       profit: "Profit",
@@ -548,7 +548,7 @@
       infoP3:
         "Les cotes sont ajoutées uniquement lorsque le marché concerné devient disponible. Elles servent à comparer le prix du marché avec l’estimation indépendante du modèle. Seules les prévisions avec des cotes disponibles sont publiées comme signaux.",
       infoP4:
-        "Le modèle couvre uniquement la Premier League, la Liga, la Serie A et la Bundesliga. Il n’analyse pas les coupes nationales, les compétitions de clubs ni les matchs internationaux.",
+        "Le modèle couvre uniquement la Premier League, l’EFL Championship, la Liga, la Serie A et la Bundesliga. Il n’analyse pas les coupes nationales, les compétitions de clubs ni les matchs internationaux.",
       infoP5:
         "Les prévisions terminées publiées et leurs résultats réels peuvent être consultés dans la section Historique.",
       infoP6: "Analyse statistique uniquement — les probabilités sont des estimations, pas des garanties.",
@@ -568,9 +568,9 @@
       colFinalCards: "Cartons finaux",
       colFinalUo: "Total final",
       noSignalsInfoTextCards:
-        "Corner Edge analyse uniquement les matchs de Premier League, La Liga, Serie A et Bundesliga. Les sélections sont publiées 24–48 heures avant le coup d’envoi. Le modèle cartons évalue la probabilité statistique indépendamment du marché et génère un signal uniquement lorsqu’elle dépasse un seuil historiquement validé. Les calculs d’EV basés sur le marché ne sont pas utilisés pour sélectionner ou classer les signaux. Les coupes nationales, les compétitions européennes de clubs et les matchs internationaux ne sont pas analysés, car les rotations et l’incertitude des compositions peuvent fausser les données.",
+        "Corner Edge analyse uniquement les matchs de Premier League, EFL Championship, La Liga, Serie A et Bundesliga. Les sélections sont publiées 24–48 heures avant le coup d’envoi. Le modèle cartons évalue la probabilité statistique indépendamment du marché et génère un signal uniquement lorsqu’elle dépasse un seuil historiquement validé. Les calculs d’EV basés sur le marché ne sont pas utilisés pour sélectionner ou classer les signaux. Les coupes nationales, les compétitions européennes de clubs et les matchs internationaux ne sont pas analysés, car les rotations et l’incertitude des compositions peuvent fausser les données.",
       noSignalsInfoTextUo:
-        "Corner Edge analyse uniquement les matchs de Premier League, La Liga, Serie A et Bundesliga. Les sélections sont publiées 24–48 heures avant le coup d’envoi. Le modèle Plus/Moins évalue la probabilité statistique indépendamment du marché et génère un signal uniquement lorsqu’elle dépasse un seuil historiquement validé. Les calculs d’EV basés sur le marché ne sont pas utilisés pour sélectionner ou classer les signaux. Les coupes nationales, les compétitions européennes de clubs et les matchs internationaux ne sont pas analysés, car les rotations et l’incertitude des compositions peuvent fausser les données.",
+        "Corner Edge analyse uniquement les matchs de Premier League, EFL Championship, La Liga, Serie A et Bundesliga. Les sélections sont publiées 24–48 heures avant le coup d’envoi. Le modèle Plus/Moins évalue la probabilité statistique indépendamment du marché et génère un signal uniquement lorsqu’elle dépasse un seuil historiquement validé. Les calculs d’EV basés sur le marché ne sont pas utilisés pour sélectionner ou classer les signaux. Les coupes nationales, les compétitions européennes de clubs et les matchs internationaux ne sont pas analysés, car les rotations et l’incertitude des compositions peuvent fausser les données.",
     },
     it: {
       matchAnalysis: "ANALISI DELLA PARTITA",
@@ -580,7 +580,7 @@
       noSignals: "Al momento non ci sono segnali imminenti pubblicati.",
       noSignalsInfoTitle: "Al momento non ci sono selezioni che soddisfano i criteri",
       noSignalsInfoText:
-        "Corner Edge analizza solo partite di Premier League, La Liga, Serie A e Bundesliga. Le selezioni vengono pubblicate 24–48 ore prima del calcio d’inizio. Il modello valuta la probabilità statistica indipendentemente dal mercato e genera un segnale solo quando supera una soglia validata storicamente. I calcoli di EV basati sul mercato non vengono utilizzati per selezionare o ordinare i segnali. Le coppe nazionali, le competizioni europee per club e le partite internazionali non vengono analizzate, poiché le rotazioni della rosa e l’incertezza sulle formazioni possono distorcere i dati.",
+        "Corner Edge analizza solo partite di Premier League, EFL Championship, La Liga, Serie A e Bundesliga. Le selezioni vengono pubblicate 24–48 ore prima del calcio d’inizio. Il modello valuta la probabilità statistica indipendentemente dal mercato e genera un segnale solo quando supera una soglia validata storicamente. I calcoli di EV basati sul mercato non vengono utilizzati per selezionare o ordinare i segnali. Le coppe nazionali, le competizioni europee per club e le partite internazionali non vengono analizzate, poiché le rotazioni della rosa e l’incertezza sulle formazioni possono distorcere i dati.",
       hitRate: "Tasso di successo",
       roi: "ROI",
       profit: "Profitto",
@@ -637,7 +637,7 @@
       infoP3:
         "Le quote vengono aggiunte solo quando il mercato corrispondente è disponibile. Servono a confrontare il prezzo di mercato con la stima indipendente del modello. Solo le previsioni con quote disponibili vengono pubblicate come segnali.",
       infoP4:
-        "Il modello copre solo Premier League, La Liga, Serie A e Bundesliga. Non analizza coppe nazionali, competizioni per club o partite internazionali.",
+        "Il modello copre solo Premier League, EFL Championship, La Liga, Serie A e Bundesliga. Non analizza coppe nazionali, competizioni per club o partite internazionali.",
       infoP5:
         "Le previsioni pubblicate concluse e i loro risultati reali possono essere consultati nella sezione Cronologia.",
       infoP6: "Solo analisi statistica — le probabilità sono stime, non garanzie.",
@@ -657,9 +657,9 @@
       colFinalCards: "Cartellini finali",
       colFinalUo: "Totale finale",
       noSignalsInfoTextCards:
-        "Corner Edge analizza solo le partite di Premier League, La Liga, Serie A e Bundesliga. Le selezioni vengono pubblicate 24–48 ore prima del calcio d’inizio. Il modello cartellini valuta la probabilità statistica indipendentemente dal mercato e genera un segnale solo quando supera una soglia storicamente validata. I calcoli di EV basati sul mercato non vengono usati per selezionare o ordinare i segnali. Coppe nazionali, competizioni europee per club e partite internazionali non vengono analizzate, perché rotazioni e incertezza nelle formazioni possono distorcere i dati.",
+        "Corner Edge analizza solo le partite di Premier League, EFL Championship, La Liga, Serie A e Bundesliga. Le selezioni vengono pubblicate 24–48 ore prima del calcio d’inizio. Il modello cartellini valuta la probabilità statistica indipendentemente dal mercato e genera un segnale solo quando supera una soglia storicamente validata. I calcoli di EV basati sul mercato non vengono usati per selezionare o ordinare i segnali. Coppe nazionali, competizioni europee per club e partite internazionali non vengono analizzate, perché rotazioni e incertezza nelle formazioni possono distorcere i dati.",
       noSignalsInfoTextUo:
-        "Corner Edge analizza solo le partite di Premier League, La Liga, Serie A e Bundesliga. Le selezioni vengono pubblicate 24–48 ore prima del calcio d’inizio. Il modello Over/Under valuta la probabilità statistica indipendentemente dal mercato e genera un segnale solo quando supera una soglia storicamente validata. I calcoli di EV basati sul mercato non vengono usati per selezionare o ordinare i segnali. Coppe nazionali, competizioni europee per club e partite internazionali non vengono analizzate, perché rotazioni e incertezza nelle formazioni possono distorcere i dati.",
+        "Corner Edge analizza solo le partite di Premier League, EFL Championship, La Liga, Serie A e Bundesliga. Le selezioni vengono pubblicate 24–48 ore prima del calcio d’inizio. Il modello Over/Under valuta la probabilità statistica indipendentemente dal mercato e genera un segnale solo quando supera una soglia storicamente validata. I calcoli di EV basati sul mercato non vengono usati per selezionare o ordinare i segnali. Coppe nazionali, competizioni europee per club e partite internazionali non vengono analizzate, perché rotazioni e incertezza nelle formazioni possono distorcere i dati.",
     },
     tr: {
       matchAnalysis: "MAÇ ANALİZİ",
@@ -669,7 +669,7 @@
       noSignals: "Şu anda yayınlanmış yaklaşan sinyal yok.",
       noSignalsInfoTitle: "Şu anda kriterleri karşılayan bir seçim bulunmuyor",
       noSignalsInfoText:
-        "Corner Edge yalnızca Premier League, La Liga, Serie A ve Bundesliga maçlarını analiz eder. Seçimler başlangıçtan 24–48 saat önce yayınlanır. Model, istatistiksel olasılığı piyasadan bağımsız olarak değerlendirir ve yalnızca tarihsel olarak doğrulanmış bir eşiği aştığında sinyal üretir. Piyasa temelli EV hesaplamaları sinyalleri seçmek veya sıralamak için kullanılmaz. Ulusal kupalar, Avrupa kulüp organizasyonları ve uluslararası maçlar; kadro rotasyonları ve ilk 11 belirsizliği verileri bozabileceği için analiz edilmez.",
+        "Corner Edge yalnızca Premier League, EFL Championship, La Liga, Serie A ve Bundesliga maçlarını analiz eder. Seçimler başlangıçtan 24–48 saat önce yayınlanır. Model, istatistiksel olasılığı piyasadan bağımsız olarak değerlendirir ve yalnızca tarihsel olarak doğrulanmış bir eşiği aştığında sinyal üretir. Piyasa temelli EV hesaplamaları sinyalleri seçmek veya sıralamak için kullanılmaz. Ulusal kupalar, Avrupa kulüp organizasyonları ve uluslararası maçlar; kadro rotasyonları ve ilk 11 belirsizliği verileri bozabileceği için analiz edilmez.",
       hitRate: "İsabet oranı",
       roi: "ROI",
       profit: "Kâr",
@@ -726,7 +726,7 @@
       infoP3:
         "Oranlar yalnızca ilgili piyasa açıldıktan sonra eklenir. Piyasa fiyatını modelin bağımsız tahminiyle karşılaştırmak için gösterilir. Yalnızca oranı mevcut olan tahminler sinyal olarak yayımlanır.",
       infoP4:
-        "Model yalnızca Premier League, La Liga, Serie A ve Bundesliga'yı kapsar. Yerel kupaları, kulüp turnuvalarını veya uluslararası maçları analiz etmez.",
+        "Model yalnızca Premier League, EFL Championship, La Liga, Serie A ve Bundesliga'yı kapsar. Yerel kupaları, kulüp turnuvalarını veya uluslararası maçları analiz etmez.",
       infoP5: "Yayımlanan tamamlanmış tahminler ve gerçek sonuçları Geçmiş bölümünde kontrol edilebilir.",
       infoP6: "Yalnızca istatistiksel analiz — olasılıklar tahmindir, garanti değildir.",
       infoClose: "Kapat",
@@ -745,9 +745,9 @@
       colFinalCards: "Final kart",
       colFinalUo: "Final toplam",
       noSignalsInfoTextCards:
-        "Corner Edge yalnızca Premier League, La Liga, Serie A ve Bundesliga maçlarını analiz eder. Seçimler kick-off’tan 24–48 saat önce yayınlanır. Kart modeli istatistiksel olasılığı piyasadan bağımsız değerlendirir ve yalnızca tarihsel olarak doğrulanmış bir eşiği aştığında sinyal üretir. Piyasa tabanlı EV hesaplamaları sinyalleri seçmek veya sıralamak için kullanılmaz. Ulusal kupalar, Avrupa kulüp müsabakaları ve uluslararası maçlar analiz edilmez; çünkü rotasyon ve kadro belirsizliği verileri bozabilir.",
+        "Corner Edge yalnızca Premier League, EFL Championship, La Liga, Serie A ve Bundesliga maçlarını analiz eder. Seçimler kick-off’tan 24–48 saat önce yayınlanır. Kart modeli istatistiksel olasılığı piyasadan bağımsız değerlendirir ve yalnızca tarihsel olarak doğrulanmış bir eşiği aştığında sinyal üretir. Piyasa tabanlı EV hesaplamaları sinyalleri seçmek veya sıralamak için kullanılmaz. Ulusal kupalar, Avrupa kulüp müsabakaları ve uluslararası maçlar analiz edilmez; çünkü rotasyon ve kadro belirsizliği verileri bozabilir.",
       noSignalsInfoTextUo:
-        "Corner Edge yalnızca Premier League, La Liga, Serie A ve Bundesliga maçlarını analiz eder. Seçimler kick-off’tan 24–48 saat önce yayınlanır. Üst/Alt modeli istatistiksel olasılığı piyasadan bağımsız değerlendirir ve yalnızca tarihsel olarak doğrulanmış bir eşiği aştığında sinyal üretir. Piyasa tabanlı EV hesaplamaları sinyalleri seçmek veya sıralamak için kullanılmaz. Ulusal kupalar, Avrupa kulüp müsabakaları ve uluslararası maçlar analiz edilmez; çünkü rotasyon ve kadro belirsizliği verileri bozabilir.",
+        "Corner Edge yalnızca Premier League, EFL Championship, La Liga, Serie A ve Bundesliga maçlarını analiz eder. Seçimler kick-off’tan 24–48 saat önce yayınlanır. Üst/Alt modeli istatistiksel olasılığı piyasadan bağımsız değerlendirir ve yalnızca tarihsel olarak doğrulanmış bir eşiği aştığında sinyal üretir. Piyasa tabanlı EV hesaplamaları sinyalleri seçmek veya sıralamak için kullanılmaz. Ulusal kupalar, Avrupa kulüp müsabakaları ve uluslararası maçlar analiz edilmez; çünkü rotasyon ve kadro belirsizliği verileri bozabilir.",
     },
     pl: {
       matchAnalysis: "ANALIZA MECZU",
@@ -757,7 +757,7 @@
       noSignals: "W tej chwili nie ma opublikowanych nadchodzących sygnałów.",
       noSignalsInfoTitle: "Obecnie nie ma typów spełniających kryteria",
       noSignalsInfoText:
-        "Corner Edge analizuje wyłącznie mecze Premier League, La Liga, Serie A i Bundesligi. Selekcje są publikowane 24–48 godzin przed rozpoczęciem spotkania. Model ocenia prawdopodobieństwo statystyczne niezależnie od rynku i generuje sygnał tylko wtedy, gdy przekracza ono historycznie zweryfikowany próg. Oparte na rynku obliczenia EV nie są używane do wyboru ani klasyfikowania sygnałów. Krajowe puchary, europejskie rozgrywki klubowe i mecze międzynarodowe nie są analizowane, ponieważ rotacje w składzie i niepewność co do wyjściowych jedenastek mogą zniekształcić dane.",
+        "Corner Edge analizuje wyłącznie mecze Premier League, EFL Championship, La Liga, Serie A i Bundesligi. Selekcje są publikowane 24–48 godzin przed rozpoczęciem spotkania. Model ocenia prawdopodobieństwo statystyczne niezależnie od rynku i generuje sygnał tylko wtedy, gdy przekracza ono historycznie zweryfikowany próg. Oparte na rynku obliczenia EV nie są używane do wyboru ani klasyfikowania sygnałów. Krajowe puchary, europejskie rozgrywki klubowe i mecze międzynarodowe nie są analizowane, ponieważ rotacje w składzie i niepewność co do wyjściowych jedenastek mogą zniekształcić dane.",
       hitRate: "Skuteczność",
       roi: "ROI",
       profit: "Zysk",
@@ -814,7 +814,7 @@
       infoP3:
         "Kursy są dodawane dopiero po udostępnieniu odpowiedniego rynku. Pokazujemy je, aby porównać cenę rynkową z niezależną oceną modelu. Jako sygnały publikowane są tylko prognozy z dostępnymi kursami.",
       infoP4:
-        "Model obejmuje tylko Premier League, La Liga, Serie A i Bundesligę. Nie analizuje pucharów krajowych, rozgrywek klubowych ani meczów międzynarodowych.",
+        "Model obejmuje tylko Premier League, EFL Championship, La Liga, Serie A i Bundesligę. Nie analizuje pucharów krajowych, rozgrywek klubowych ani meczów międzynarodowych.",
       infoP5: "Opublikowane zakończone prognozy i ich rzeczywiste wyniki można sprawdzić w sekcji Historia.",
       infoP6: "Wyłącznie analiza statystyczna — prawdopodobieństwa są szacunkami, a nie gwarancjami.",
       infoClose: "Zamknij",
@@ -833,9 +833,9 @@
       colFinalCards: "Końcowe kartki",
       colFinalUo: "Końcowy total",
       noSignalsInfoTextCards:
-        "Corner Edge analizuje wyłącznie mecze Premier League, La Liga, Serie A i Bundesligi. Selekcje są publikowane 24–48 godzin przed rozpoczęciem. Model kartek ocenia prawdopodobieństwo statystyczne niezależnie od rynku i generuje sygnał tylko wtedy, gdy przekracza historycznie zweryfikowany próg. Obliczenia EV oparte na rynku nie są używane do wyboru ani rankingowania sygnałów. Puchary krajowe, europejskie rozgrywki klubowe i mecze międzynarodowe nie są analizowane, ponieważ rotacje i niepewność składów mogą zniekształcać dane.",
+        "Corner Edge analizuje wyłącznie mecze Premier League, EFL Championship, La Liga, Serie A i Bundesligi. Selekcje są publikowane 24–48 godzin przed rozpoczęciem. Model kartek ocenia prawdopodobieństwo statystyczne niezależnie od rynku i generuje sygnał tylko wtedy, gdy przekracza historycznie zweryfikowany próg. Obliczenia EV oparte na rynku nie są używane do wyboru ani rankingowania sygnałów. Puchary krajowe, europejskie rozgrywki klubowe i mecze międzynarodowe nie są analizowane, ponieważ rotacje i niepewność składów mogą zniekształcać dane.",
       noSignalsInfoTextUo:
-        "Corner Edge analizuje wyłącznie mecze Premier League, La Liga, Serie A i Bundesligi. Selekcje są publikowane 24–48 godzin przed rozpoczęciem. Model Over/Under ocenia prawdopodobieństwo statystyczne niezależnie od rynku i generuje sygnał tylko wtedy, gdy przekracza historycznie zweryfikowany próg. Obliczenia EV oparte na rynku nie są używane do wyboru ani rankingowania sygnałów. Puchary krajowe, europejskie rozgrywki klubowe i mecze międzynarodowe nie są analizowane, ponieważ rotacje i niepewność składów mogą zniekształcać dane.",
+        "Corner Edge analizuje wyłącznie mecze Premier League, EFL Championship, La Liga, Serie A i Bundesligi. Selekcje są publikowane 24–48 godzin przed rozpoczęciem. Model Over/Under ocenia prawdopodobieństwo statystyczne niezależnie od rynku i generuje sygnał tylko wtedy, gdy przekracza historycznie zweryfikowany próg. Obliczenia EV oparte na rynku nie są używane do wyboru ani rankingowania sygnałów. Puchary krajowe, europejskie rozgrywki klubowe i mecze międzynarodowe nie są analizowane, ponieważ rotacje i niepewność składów mogą zniekształcać dane.",
     },
     ru: {
       matchAnalysis: "АНАЛИЗ МАТЧА",
@@ -845,7 +845,7 @@
       noSignals: "На данный момент нет опубликованных предстоящих сигналов.",
       noSignalsInfoTitle: "Сейчас нет сигналов, соответствующих критериям",
       noSignalsInfoText:
-        "Corner Edge анализирует только матчи Премьер-лиги, Ла Лиги, Серии A и Бундеслиги. Сигналы публикуются за 24–48 часов до начала матча. Модель оценивает статистическую вероятность независимо от рынка и генерирует сигнал только тогда, когда она превышает исторически подтверждённый порог. Рыночные расчёты EV не используются для отбора или ранжирования сигналов. Национальные кубки, европейские клубные турниры и международные матчи не анализируются, поскольку ротация состава и неопределённость стартовых составов могут исказить данные.",
+        "Corner Edge анализирует только матчи Премьер-лиги, Чемпионшипа, Ла Лиги, Серии A и Бундеслиги. Сигналы публикуются за 24–48 часов до начала матча. Модель оценивает статистическую вероятность независимо от рынка и генерирует сигнал только тогда, когда она превышает исторически подтверждённый порог. Рыночные расчёты EV не используются для отбора или ранжирования сигналов. Национальные кубки, европейские клубные турниры и международные матчи не анализируются, поскольку ротация состава и неопределённость стартовых составов могут исказить данные.",
       hitRate: "Процент успеха",
       roi: "ROI",
       profit: "Прибыль",
@@ -902,7 +902,7 @@
       infoP3:
         "Коэффициенты добавляются только после появления соответствующего рынка. Они показаны для сравнения рыночной цены с независимой оценкой модели. В качестве сигналов публикуются только прогнозы с доступными коэффициентами.",
       infoP4:
-        "Модель охватывает только Premier League, La Liga, Serie A и Bundesliga. Она не анализирует национальные кубки, клубные турниры или международные матчи.",
+        "Модель охватывает только Premier League, EFL Championship, La Liga, Serie A и Bundesliga. Она не анализирует национальные кубки, клубные турниры или международные матчи.",
       infoP5: "Опубликованные завершённые прогнозы и их фактические результаты можно проверить в разделе «История».",
       infoP6: "Только статистический анализ — вероятности являются оценками, а не гарантиями.",
       infoClose: "Закрыть",
@@ -921,9 +921,9 @@
       colFinalCards: "Итоговые карточки",
       colFinalUo: "Итоговый тотал",
       noSignalsInfoTextCards:
-        "Corner Edge анализирует матчи только из Premier League, La Liga, Serie A и Bundesliga. Селекции публикуются за 24–48 часов до начала. Модель карточек оценивает статистическую вероятность независимо от рынка и формирует сигнал только когда она превышает исторически подтверждённый порог. Рыночные расчёты EV не используются для выбора или ранжирования сигналов. Национальные кубки, европейские клубные турниры и международные матчи не анализируются, поскольку ротации и неопределённость составов могут искажать данные.",
+        "Corner Edge анализирует матчи только из Premier League, EFL Championship, La Liga, Serie A и Bundesliga. Селекции публикуются за 24–48 часов до начала. Модель карточек оценивает статистическую вероятность независимо от рынка и формирует сигнал только когда она превышает исторически подтверждённый порог. Рыночные расчёты EV не используются для выбора или ранжирования сигналов. Национальные кубки, европейские клубные турниры и международные матчи не анализируются, поскольку ротации и неопределённость составов могут искажать данные.",
       noSignalsInfoTextUo:
-        "Corner Edge анализирует матчи только из Premier League, La Liga, Serie A и Bundesliga. Селекции публикуются за 24–48 часов до начала. Модель тотала оценивает статистическую вероятность независимо от рынка и формирует сигнал только когда она превышает исторически подтверждённый порог. Рыночные расчёты EV не используются для выбора или ранжирования сигналов. Национальные кубки, европейские клубные турниры и международные матчи не анализируются, поскольку ротации и неопределённость составов могут искажать данные.",
+        "Corner Edge анализирует матчи только из Premier League, EFL Championship, La Liga, Serie A и Bundesliga. Селекции публикуются за 24–48 часов до начала. Модель тотала оценивает статистическую вероятность независимо от рынка и формирует сигнал только когда она превышает исторически подтверждённый порог. Рыночные расчёты EV не используются для выбора или ранжирования сигналов. Национальные кубки, европейские клубные турниры и международные матчи не анализируются, поскольку ротации и неопределённость составов могут искажать данные.",
     },
   };
 
