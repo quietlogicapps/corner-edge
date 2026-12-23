@@ -1442,7 +1442,7 @@
     });
   }
 
-  const HOME_LEAGUE_ORDER = ["Premier League", "La Liga", "Serie A", "Bundesliga"];
+  const HOME_LEAGUE_ORDER = ["Premier League", "EFL Championship", "La Liga", "Serie A", "Bundesliga"];
 
   function yearMonthInDeviceTz(date) {
     const parts = new Intl.DateTimeFormat("en-CA", {
