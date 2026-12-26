@@ -71,6 +71,18 @@
       "finalCards": 1,
       "status": "LOST",
       "publishedAtUtc": "2026-12-18T19:31:12Z"
+    },
+    {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "league": "Premier League",
+      "homeTeam": "Tottenham",
+      "awayTeam": "Bournemouth",
+      "line": "3+",
+      "probability": 62.18,
+      "odds": 1.66,
+      "finalCards": 4,
+      "status": "WIN",
+      "publishedAtUtc": "2026-12-23T09:29:36Z"
     }
   ]
 }
