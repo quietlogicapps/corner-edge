@@ -26,17 +26,6 @@
   },
   "signals": [
     {
-      "kickoffUtc": "2026-12-29T19:30:00Z",
-      "league": "Premier League",
-      "homeTeam": "Tottenham",
-      "awayTeam": "Brighton",
-      "line": "9+",
-      "probability": 59.61,
-      "odds": 1.72,
-      "signal": "SIGNAL",
-      "publishedAtUtc": "2026-12-27T21:25:44Z"
-    },
-    {
       "kickoffUtc": "2026-12-30T19:30:00Z",
       "league": "Premier League",
       "homeTeam": "Crystal Palace",
