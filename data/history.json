@@ -707,8 +707,8 @@
       "line": "9+",
       "probability": 55.36,
       "odds": 1.8,
-      "finalCorners": 6,
-      "status": "LOST",
+      "finalCorners": 10,
+      "status": "WIN",
       "publishedAtUtc": "2026-12-27T21:31:34Z"
     }
   ]
