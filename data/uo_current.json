@@ -35,6 +35,17 @@
       "odds": 1.8,
       "signal": "SIGNAL",
       "publishedAtUtc": "2026-12-30T12:36:04Z"
+    },
+    {
+      "kickoffUtc": "2027-01-01T15:00:00Z",
+      "league": "EFL Championship",
+      "homeTeam": "Wrexham",
+      "awayTeam": "Bolton",
+      "line": "Over 2.5",
+      "probability": 55.34,
+      "odds": 1.9,
+      "signal": "SIGNAL",
+      "publishedAtUtc": "2026-12-30T12:46:25Z"
     }
   ]
 }
