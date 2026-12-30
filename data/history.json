@@ -686,6 +686,18 @@
       "finalCorners": 7,
       "status": "LOST",
       "publishedAtUtc": "2026-12-27T21:25:44Z"
+    },
+    {
+      "kickoffUtc": "2026-12-30T19:30:00Z",
+      "league": "Premier League",
+      "homeTeam": "Fulham",
+      "awayTeam": "Arsenal",
+      "line": "9+",
+      "probability": 55.41,
+      "odds": 1.8,
+      "finalCorners": 6,
+      "status": "LOST",
+      "publishedAtUtc": "2026-12-27T21:33:09Z"
     }
   ]
 }

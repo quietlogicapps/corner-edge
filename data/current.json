@@ -39,17 +39,6 @@
     {
       "kickoffUtc": "2026-12-30T19:30:00Z",
       "league": "Premier League",
-      "homeTeam": "Fulham",
-      "awayTeam": "Arsenal",
-      "line": "9+",
-      "probability": 55.41,
-      "odds": 1.8,
-      "signal": "SIGNAL",
-      "publishedAtUtc": "2026-12-27T21:33:09Z"
-    },
-    {
-      "kickoffUtc": "2026-12-30T19:30:00Z",
-      "league": "Premier League",
       "homeTeam": "Manchester United",
       "awayTeam": "Sunderland",
       "line": "9+",
