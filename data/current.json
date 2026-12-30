@@ -57,6 +57,17 @@
       "odds": 1.8,
       "signal": "SIGNAL",
       "publishedAtUtc": "2026-12-27T21:34:56Z"
+    },
+    {
+      "kickoffUtc": "2027-01-01T15:00:00Z",
+      "league": "EFL Championship",
+      "homeTeam": "West Brom",
+      "awayTeam": "Stoke",
+      "line": "9+",
+      "probability": 60.33,
+      "odds": 1.72,
+      "signal": "SIGNAL",
+      "publishedAtUtc": "2026-12-30T12:44:30Z"
     }
   ]
 }
