@@ -46,6 +46,17 @@
       "odds": 1.8,
       "signal": "SIGNAL",
       "publishedAtUtc": "2026-12-31T10:17:57Z"
+    },
+    {
+      "kickoffUtc": "2027-01-02T17:30:00Z",
+      "league": "Premier League",
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Aston Villa",
+      "line": "9+",
+      "probability": 57.5,
+      "odds": 1.72,
+      "signal": "SIGNAL",
+      "publishedAtUtc": "2026-12-31T10:40:39Z"
     }
   ]
 }
