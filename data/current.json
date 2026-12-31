@@ -68,6 +68,17 @@
       "odds": 1.72,
       "signal": "SIGNAL",
       "publishedAtUtc": "2026-12-31T10:49:55Z"
+    },
+    {
+      "kickoffUtc": "2027-01-03T19:45:00Z",
+      "league": "Serie A",
+      "homeTeam": "Bologna",
+      "awayTeam": "Juventus",
+      "line": "9+",
+      "probability": 59.27,
+      "odds": 1.72,
+      "signal": "SIGNAL",
+      "publishedAtUtc": "2026-12-31T11:15:56Z"
     }
   ]
 }
