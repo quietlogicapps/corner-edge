@@ -1,3 +1,16 @@
 {
-  "predictions": []
+  "predictions": [
+    {
+      "kickoffUtc": "2027-01-01T15:00:00Z",
+      "league": "EFL Championship",
+      "homeTeam": "Bristol City",
+      "awayTeam": "West Ham",
+      "line": "Over 2.5",
+      "probability": 55.34,
+      "odds": 1.8,
+      "finalTotal": 3,
+      "status": "WIN",
+      "publishedAtUtc": "2026-12-30T12:36:04Z"
+    }
+  ]
 }
