@@ -734,6 +734,18 @@
       "finalCorners": 8,
       "status": "LOST",
       "publishedAtUtc": "2026-12-30T12:44:30Z"
+    },
+    {
+      "kickoffUtc": "2027-01-01T20:00:00Z",
+      "league": "Premier League",
+      "homeTeam": "Leeds",
+      "awayTeam": "Everton",
+      "line": "9+",
+      "probability": 54.21,
+      "odds": 1.8,
+      "finalCorners": 10,
+      "status": "WIN",
+      "publishedAtUtc": "2026-12-31T10:17:57Z"
     }
   ]
 }
