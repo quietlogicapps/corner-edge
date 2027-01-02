@@ -746,6 +746,18 @@
       "finalCorners": 10,
       "status": "WIN",
       "publishedAtUtc": "2026-12-31T10:17:57Z"
+    },
+    {
+      "kickoffUtc": "2027-01-02T11:30:00Z",
+      "league": "Serie A",
+      "homeTeam": "Cagliari",
+      "awayTeam": "Genoa",
+      "line": "8+",
+      "probability": 58.88,
+      "odds": 1.72,
+      "finalCorners": 6,
+      "status": "LOST",
+      "publishedAtUtc": "2026-12-31T10:49:55Z"
     }
   ]
 }
