@@ -23,6 +23,18 @@
       "finalTotal": 3,
       "status": "WIN",
       "publishedAtUtc": "2026-12-30T12:46:25Z"
+    },
+    {
+      "kickoffUtc": "2027-01-02T15:15:00Z",
+      "league": "La Liga",
+      "homeTeam": "Levante",
+      "awayTeam": "Valencia",
+      "line": "Over 2.5",
+      "probability": 63.31,
+      "odds": 1.9,
+      "finalTotal": 0,
+      "status": "LOST",
+      "publishedAtUtc": "2026-12-31T11:26:03Z"
     }
   ]
 }
